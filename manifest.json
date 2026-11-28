@@ -1,9 +1,9 @@
 {
   "flow": {
-    "versionName": "4.110.3",
-    "versionCode": "905100003",
-    "url": "https://github.com/emecede/FlowUpdater/releases/download/v1.0.2/flow-4.110.3.xapk",
-    "sha256": "A274DC866B6ADC266A0DBE64B884BDA7C7D6764703C43AA4EA0B0500A74F0127",
+    "versionName": "4.113.2",
+    "versionCode": "905130002",
+    "url": "https://github.com/emecede/FlowUpdater/releases/download/v1.0.3/flow-4.113.2.apkm",
+    "sha256": "888146fd7c84ffb41f69211cb7e2d9c495131522e7910df09e7443de49ddf6b8",
     "notes": ""
   },
   "updater": {
